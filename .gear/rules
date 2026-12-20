@@ -1,0 +1,4 @@
+# Правила gear для mbpoll (AltLinux): дерево upstream
+# (github.com/epsilonrt/mbpoll) по тегу v<версия> -> mbpoll-<версия>.tar.
+spec: .gear/mbpoll.spec
+tar: v@version@:. name=@name@-@version@
